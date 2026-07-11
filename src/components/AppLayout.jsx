@@ -1,17 +1,6 @@
 import { jsx, jsxs } from "react/jsx-runtime";
 import { Link, useRouterState } from "@tanstack/react-router";
-import {
-  LayoutDashboard,
-  PlusCircle,
-  ListChecks,
-  CalendarClock,
-  BarChart3,
-  Network,
-  Moon,
-  Sun,
-  Cpu,
-  Github,
-} from "lucide-react";
+import { LayoutDashboard, CirclePlus as PlusCircle, ListChecks, CalendarClock, ChartBar as BarChart3, Network, Moon, Sun, Cpu, Github } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { useTheme } from "@/components/theme";
 import { useEngineState, computeMetrics } from "@/lib/taskflow/useEngine";

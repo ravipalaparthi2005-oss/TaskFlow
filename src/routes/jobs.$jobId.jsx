@@ -1,7 +1,7 @@
 import { jsx, jsxs } from "react/jsx-runtime";
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { toast } from "sonner";
-import { ArrowLeft, RotateCcw, AlertTriangle, Clock, Timer, Hash } from "lucide-react";
+import { ArrowLeft, RotateCcw, TriangleAlert as AlertTriangle, Clock, Timer, Hash } from "lucide-react";
 import { AppLayout } from "@/components/AppLayout";
 import { Panel } from "@/components/stat-card";
 import { LifecycleTimeline } from "@/components/LifecycleTimeline";

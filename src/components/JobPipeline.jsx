@@ -1,7 +1,7 @@
 import { jsx, jsxs } from "react/jsx-runtime";
 import { useMemo } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Clock, Cpu, CheckCircle2, ArrowRight, XCircle } from "lucide-react";
+import { Clock, Cpu, CircleCheck as CheckCircle2, ArrowRight, Circle as XCircle } from "lucide-react";
 import { useEngineState } from "@/lib/taskflow/useEngine";
 import { PRIORITY_WEIGHT, JOB_TYPE_LABELS } from "@/lib/taskflow/types";
 import { cn } from "@/lib/utils";

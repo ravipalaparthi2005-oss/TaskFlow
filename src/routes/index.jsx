@@ -1,16 +1,6 @@
 import { jsx, jsxs } from "react/jsx-runtime";
 import { createFileRoute, Link } from "@tanstack/react-router";
-import {
-  Activity,
-  CheckCircle2,
-  Clock,
-  ListChecks,
-  Loader2,
-  XCircle,
-  CalendarClock,
-  Gauge,
-  PlusCircle,
-} from "lucide-react";
+import { Activity, CircleCheck as CheckCircle2, Clock, ListChecks, Loader as Loader2, Circle as XCircle, CalendarClock, Gauge, CirclePlus as PlusCircle } from "lucide-react";
 import {
   PieChart,
   Pie,
